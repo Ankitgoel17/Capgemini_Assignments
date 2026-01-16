@@ -1,8 +1,8 @@
 import java.util.*;
 class Student{
-    String name;
-    int rollno ;
-    int marks;
+    String name;//instance variable
+    int rollno ;//instance variable
+    int marks;//instance variable
   
 
     Student(String name1,int rollno1,int marks1){
